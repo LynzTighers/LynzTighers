@@ -11,7 +11,7 @@
 
 Computer Engineering student @ Ohio State 🎓  
 Curious by nature, analytical by habit, developer by choice. 🧠  
-I love figuring out how things work, building thoughtful solutions, and turning random questions into new skills. Usually one interesting idea away from another rabbit hole. From full-stack web apps to IoT systems. I tinker in my room
+I love figuring out how things work, building thoughtful solutions, and turning random questions into new skills. Usually one interesting idea away from another rabbit hole. From full-stack web apps to IoT systems and embedded controllers. I tinker in my room
 
 🌱 &nbsp;I'm currently learning **Strengthening my full-stack development skills, exploring cloud computing (AWS ☁️)**  
 👯 &nbsp;I'm looking to collaborate on **Full-stack applications, creative IoT projects, and technology that solves real problems. Bonus points if it blends different disciplines!**  
@@ -44,6 +44,15 @@ I love figuring out how things work, building thoughtful solutions, and turning 
   <img src="https://img.shields.io/badge/Tailwind%20CSS-24233A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Vite-24233A?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
   <img src="https://img.shields.io/badge/Express-24233A?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
+</p>
+
+<p>
+  <sub><b>Embedded &amp; Hardware</b></sub><br />
+  <img src="https://img.shields.io/badge/ESP32-24233A?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Arduino-24233A?style=for-the-badge&logo=arduino&logoColor=00979D" alt="Arduino" />
+  <img src="https://img.shields.io/badge/PlatformIO-24233A?style=for-the-badge&logo=platformio&logoColor=F5822A" alt="PlatformIO" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-24233A?style=for-the-badge&logo=raspberrypi&logoColor=A22846" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/Onshape-24233A?style=for-the-badge&logo=onshape&logoColor=FFFFFF" alt="Onshape" />
 </p>
 
 <p>
@@ -85,13 +94,17 @@ I love figuring out how things work, building thoughtful solutions, and turning 
   <img src="https://img.shields.io/badge/Unity-24233A?style=for-the-badge&logo=unity&logoColor=FFFFFF" alt="Unity" />
 </p>
 
-**Smart Chicken Coop Door**: a Raspberry Pi 4 and USB camera system that detects chickens, with a dashboard and event history, working alongside ESP32 controllers that handle the coop door.
-<sub>Team senior capstone · private repo · in progress</sub>
+**[Automatic Chicken Coop Door](https://github.com/LynzTighers/automatic-chicken-coop-door)**: a solar-powered coop door that opens and closes on a GPS schedule. I built the ESP32-S3 controller (control logic, wiring, GPS timekeeping and a jam lockout) and modeled the door mechanism in Onshape. Teammates built the Raspberry Pi AI camera and the dashboard.
+<sub>C++ · ESP32-S3 + PlatformIO · GPS · Cytron MDD3A motor driver · Onshape CAD · OSU ECE senior capstone, team of four · completed Dec 2026</sub>
+
+<a href="https://lynztighers.github.io/automatic-chicken-coop-door/"><img src="https://raw.githubusercontent.com/LynzTighers/automatic-chicken-coop-door/main/media/gifs/wiring-sim.gif" width="100%" alt="Simulator of the coop door wiring: the door opens at 6 a.m., then the button closes it" /></a>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-24233A?style=for-the-badge&logo=raspberrypi&logoColor=A22846" alt="Raspberry Pi" />
+  <a href="https://lynztighers.github.io/automatic-chicken-coop-door/"><img src="https://img.shields.io/badge/Live%20simulator-24233A?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Live simulator" /></a>
+  <a href="https://github.com/LynzTighers/automatic-chicken-coop-door"><img src="https://img.shields.io/badge/Source-24233A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Source" /></a>
+  <a href="https://github.com/LynzTighers/automatic-chicken-coop-door/blob/main/docs/final-presentation.pdf"><img src="https://img.shields.io/badge/Presentation-24233A?style=for-the-badge&logo=adobeacrobatreader&logoColor=FFFFFF" alt="Presentation" /></a>
   <img src="https://img.shields.io/badge/ESP32-24233A?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32" />
-  <img src="https://img.shields.io/badge/In%20progress-A78BFA?style=for-the-badge" alt="In progress" />
+  <img src="https://img.shields.io/badge/C%2B%2B-24233A?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
 </p>
 
 ### 🔗 Connect With Me
@@ -112,8 +125,9 @@ I love figuring out how things work, building thoughtful solutions, and turning 
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=lynztighers&bg_color=1A1B27&color=C0CAF5&title_color=A78BFA&line=A78BFA&point=F0ABFC&area_color=A78BFA&area=true&hide_border=true&radius=10" alt="activity graph" />
+  <img width="100%" src="./assets/contribution-graph.svg" alt="Contribution graph for the last year" />
 </p>
+<p align="center"><sub>Redrawn every day by a GitHub Action from my GitHub contribution calendar.</sub></p>
 
 ### 💭 Dev Quote
 
