@@ -94,7 +94,7 @@ I love figuring out how things work, building thoughtful solutions, and turning 
   <img src="https://img.shields.io/badge/Unity-24233A?style=for-the-badge&logo=unity&logoColor=FFFFFF" alt="Unity" />
 </p>
 
-**[Automatic Chicken Coop Door](https://github.com/LynzTighers/automatic-chicken-coop-door)**: a solar-powered coop door that opens and closes on a GPS schedule. I built the ESP32-S3 controller (control logic, wiring, GPS timekeeping and a jam lockout) and modeled the door mechanism in Onshape. Teammates built the Raspberry Pi AI camera and the dashboard.
+**[Automatic Chicken Coop Door](https://github.com/LynzTighers/automatic-chicken-coop-door)**: a solar-powered coop door that opens and closes on a GPS schedule. I built the ESP32-S3 controller (control logic, wiring, GPS timekeeping and a jam lockout) and modeled the door mechanism in Onshape. As a team, we paired it with a Raspberry Pi camera that uses AI to spot predators, and a web app to watch and control the door.
 <sub>C++ · ESP32-S3 + PlatformIO · GPS · Cytron MDD3A motor driver · Onshape CAD · OSU ECE senior capstone, team of four · completed Dec 2026</sub>
 
 <a href="https://lynztighers.github.io/automatic-chicken-coop-door/"><img src="https://raw.githubusercontent.com/LynzTighers/automatic-chicken-coop-door/main/media/gifs/wiring-sim.gif" width="100%" alt="Simulator of the coop door wiring: the door opens at 6 a.m., then the button closes it" /></a>
